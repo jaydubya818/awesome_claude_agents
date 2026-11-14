@@ -408,7 +408,7 @@ agents/
 ## 📚 Documentation
 
 * [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code/sub-agents) - Official guide
-* [supervisor-orchestrator.md](supervisor-orchestrator.md) - Master coordinator documentation
+* [supervisor-orchestrator.md](../.claude/agents/orchestration/supervisor-orchestrator.md) - Master coordinator documentation
 * [COMPREHENSIVE_ANALYSIS.md](COMPREHENSIVE_ANALYSIS.md) - Complete analysis summary
 
 ---
